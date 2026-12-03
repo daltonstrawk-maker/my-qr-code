@@ -14,11 +14,14 @@
 body {
   font-family: "Outfit", sans-serif;
   background-image: url("images/bg-image.jpg");
-  background-size: 100%;
+
   color: var(--color-heading);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 /* =====================================
@@ -134,5 +137,45 @@ body {
 
   .qr-card__content {
     padding: 0 12px;
+  }
+}
+
+/* MOBILE BACKGROUND SETTINGS */
+
+@media (max-width: 600px) {
+  body {
+    background-position: center 35%;
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    background-color: #050507;
+  }
+
+  .main-container {
+    padding: 30px 16px;
+  }
+
+  .qr-card {
+    max-width: 340px;
+  }
+}
+
+/* CARD ENTRANCE ANIMATION */
+
+.qr-card {
+  animation: cardEntrance 0.9s ease-out both;
+}
+
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
   }
 }
