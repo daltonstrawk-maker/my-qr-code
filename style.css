@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-background: hsl(212, 45%, 89%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-heading: hsl(218, 44%, 22%);
+  --color-paragraph: hsl(216, 15%, 48%);
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-image: url("images/bg-image.jpg");
+  background-size: cover;
+  color: var(--color-heading);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =====================================
+   2. MAIN PAGE LAYOUT
+===================================== */
+
+.main-container {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 40px 24px;
+}
+
+/* =====================================
+   3. QR CARD CONTAINER
+===================================== */
+
+.qr-card {
+  width: 100%;
+  max-width: 320px;
+  background-color: rgb(20, 19, 19);
+  padding: 16px;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#111116, #111116) padding-box,
+    linear-gradient(135deg, #25f4ee, #8a2be2, #fe2c55) border-box;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+  transition: all 0.4s ease;
+}
+
+.qr-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* =====================================
+   4. QR CODE IMAGE
+===================================== */
+
+.qr-card__image {
+  display: block;
+  width: 100%;
+  padding: 5px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 22px;
+  transition: transform 0.4s ease;
+}
+
+.qr-card:hover img {
+  transform: scale(1.08);
+}
+
+/* =====================================
+   5. CARD TEXT CONTENT
+===================================== */
+
+.qr-card__content {
+  padding: 0 16px;
+  margin-top: 24px;
+}
+
+/* =====================================
+   6. CARD HEADING
+===================================== */
+
+.qr-card__title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: white;
+  margin-bottom: 16px;
+}
+
+/* =====================================
+   7. CARD DESCRIPTION
+===================================== */
+
+.qr-card__description {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  color: white;
+  margin-bottom: 24px;
+}
+
+/* =====================================
+   8. FOOTER
+===================================== */
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  padding: 15px;
+}
+
+.attribution a {
+  color: var(--color-heading);
+}
+
+/* =====================================
+   9. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 375px) {
+  .qr-card {
+    max-width: 320px;
+  }
+
+  .qr-card__content {
+    padding: 0 12px;
+  }
+}
