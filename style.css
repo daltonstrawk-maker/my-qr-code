@@ -140,26 +140,6 @@ body {
   }
 }
 
-/* MOBILE BACKGROUND SETTINGS */
-
-@media (max-width: 600px) {
-  body {
-    background-position: center 35%;
-
-    background-size: cover;
-
-    background-color: #050507;
-  }
-
-  .main-container {
-    padding: 30px 16px;
-  }
-
-  .qr-card {
-    max-width: 340px;
-  }
-}
-
 /* CARD ENTRANCE ANIMATION */
 
 .qr-card {
